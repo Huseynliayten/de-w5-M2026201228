@@ -39,3 +39,7 @@
 
 ## 7. Müdafiə Qeydi
 - Şifahi müdafiə üçün `explain('formatted')` və `spark.sql.shuffle.partitions` dəyişikliyi hazırdır.
+
+## 2.1. Ödəniş üsullarının normallaşdırılması
+- `card`: `1394688`, `app`: `1394580`, `CARD `: `1393733`, `cash`: `1393214` (cəmi `5576215` sətir).
+- Qayda: `lower(trim(payment))` ilə normallaşdırma (`card` yekunda `2788421` sətir).
