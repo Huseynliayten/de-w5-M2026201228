@@ -36,3 +36,6 @@
 ## 6. Spark vs DuckDB
 - DuckDB nəticəsi: `rows=1008`, `elapsed=1.0239s`
 - Qısa nəticə: `5.57M` sətir və `16 GB` RAM-lı tək kompüterdə DuckDB (`1.0239s`) Spark-ın `BroadcastHashJoin` aqreqasiyasına (`4.1937s`) nisbətən JVM overhead-siz daha sürətlidir; Spark isə paylanmış klaster və böyük həcmli ETL üçün əsas yanaşmadır.
+
+## 7. Müdafiə Qeydi
+- Şifahi müdafiə üçün `explain('formatted')` və `spark.sql.shuffle.partitions` dəyişikliyi hazırdır.
