@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+trips_*/
+zones_*.csv
+data/
+.DS_Store
